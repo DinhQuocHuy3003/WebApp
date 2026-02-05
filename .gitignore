@@ -1,0 +1,47 @@
+## =====================
+## Visual Studio
+## =====================
+.vs/
+*.user
+*.userosscache
+*.suo
+*.rsuser
+*.sln.docstates
+
+## =====================
+## Build results
+## =====================
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## =====================
+## ASP.NET Core
+## =====================
+# Commit appsettings.json
+# Ignore environment-specific files
+appsettings.Development.json
+appsettings.Production.json
+appsettings.Staging.json
+appsettings.Local.json
+
+## =====================
+## Environment / Secrets
+## =====================
+.env
+.env.*
+secrets.json
+
+## =====================
+## IDE
+## =====================
+.idea/
+.vscode/
+
+## =====================
+## OS
+## =====================
+.DS_Store
+Thumbs.db
+desktop.ini
